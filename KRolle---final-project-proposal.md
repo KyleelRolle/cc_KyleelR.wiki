@@ -1,0 +1,1 @@
+https://docs.google.com/a/nyu.edu/document/d/1hIX1chOv4fd3PIB4n8KBS3bSdxMrjGiPnGpC7G_09EI/edit?usp=sharing
