@@ -1,0 +1,1 @@
+My final project is a media page for the Iya-Sol duo OSHUN. The project uses an audio analyzer to display a frequency map of their new single '0ne'. The user can interact with this audio by scrolling over the wave form to sweep the frequency band. Although it is not functional yet, there will be a Digital photo-book that can be viewed.
